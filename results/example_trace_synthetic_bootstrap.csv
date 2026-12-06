@@ -1,0 +1,5 @@
+contrast,estimate_pp,percentile_low,percentile_high,centered_low,centered_high
+G_sel,9.2,-6.7,40.0,-21.7,25.0
+Psi_ref,11.7,-4.2,45.0,-21.7,27.5
+Omega_pool,3.3,-2.8,23.5,-17.0,9.3
+Delta_adapt,8.4,-9.2,26.8,-9.9,26.0
