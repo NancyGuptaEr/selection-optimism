@@ -1,0 +1,7 @@
+regime,shift_s,bias_G_sel,bias_Psi_ref,bias_Omega_pool,rmse_G_sel,rmse_Psi_ref,rmse_Omega_pool
+Separated,0.0,0.1,0.2,-0.2,4.0,7.4,5.5
+Separated,5.0,5.0,-0.0,0.1,6.4,7.4,5.4
+Separated,10.0,9.9,-0.1,0.1,10.7,7.1,5.4
+Reused (demos),0.0,0.1,0.2,-7.9,4.1,7.3,9.7
+Reused (demos),5.0,5.0,0.0,-7.0,6.4,7.2,8.9
+Reused (demos),10.0,10.0,-0.0,-6.2,10.8,7.2,8.1
